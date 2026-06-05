@@ -1,0 +1,8 @@
+build/
+build-*/
+cmake-build-*/
+.qtcreator/
+builder/
+*.user
+*.user.*
+CMakeLists.txt
